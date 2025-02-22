@@ -6,6 +6,13 @@
 
 Panorama of 48" x 126" layout as of 2025-02-20
 
+## Vignettes
+|----------------------------|------------------------------|
+|![](https://preview.redd.it/g16glcompw6c1.png?width=320&crop=smart&auto=webp&s=f1edc4064ce22fd7b73302d34290b19d5650e9c1)||![](https://preview.redd.it/wqoknyumpw6c1.png?width=320&crop=smart&auto=webp&s=0c5dfd0e0c20ec701b90ffd6d5ddb60cbd6c9e6d) |
+||![](https://preview.redd.it/aqr0pp7mpw6c1.png?width=640&crop=smart&auto=webp&s=e10317b0e066aff3af1bf4113d21858cae1ad4d5)||![](https://preview.redd.it/cnc4x6empw6c1.png?width=640&crop=smart&auto=webp&s=5a1ed2e898a7bb582b97e91f5d51218ff725928d)|
+||![](https://preview.redd.it/50kdwgglpw6c1.png?width=320&crop=smart&auto=webp&s=6d311ded3628e72b711011244db83f8c4fcc939f|https://preview.redd.it/185ld1blpw6c1.png?width=320&crop=smart&auto=webp&s=469541990159ee20329963764bfbb6283fcb4481)|
+||![](https://preview.redd.it/6nebzkjkpw6c1.jpg?width=320&crop=smart&auto=webp&s=689b13885be659ba63d2ebd433ec31a8c0d3acc8)||![](https://preview.redd.it/h4huq92kpw6c1.png?width=640&crop=smart&auto=webp&s=5a50bdafe81594386b539f5a81aba97cf3a6776a)
+|
 ## The Mistake On The Lake
 
 ![CUYAHOGA RIVER BURNING](https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic01.nyt.com%2Fimages%2F2019%2F06%2F22%2Flens%2F22cuyahoga-ast-1%2Fmerlin_156630303_2f6fec52-06c0-47c5-954e-260569f3af11-videoSixteenByNineJumbo1600.jpg&f=1&nofb=1&ipt=0ef16e04e3275dd293e4bdde35a2f4997cb6501bdf347eea0a2e159d8a195d0e&ipo=images)
