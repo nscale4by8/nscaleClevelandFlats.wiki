@@ -12,8 +12,8 @@ Panorama of 48" x 126" layout as of 2025-02-20
 ![](https://preview.redd.it/wqoknyumpw6c1.png?width=320&crop=smart&auto=webp&s=0c5dfd0e0c20ec701b90ffd6d5ddb60cbd6c9e6d)
 ||![](https://preview.redd.it/aqr0pp7mpw6c1.png?width=640&crop=smart&auto=webp&s=e10317b0e066aff3af1bf4113d21858cae1ad4d5)
 ![](https://preview.redd.it/cnc4x6empw6c1.png?width=640&crop=smart&auto=webp&s=5a1ed2e898a7bb582b97e91f5d51218ff725928d)
-||![](https://preview.redd.it/50kdwgglpw6c1.png?width=320&crop=smart&auto=webp&s=6d311ded3628e72b711011244db83f8c4fcc939f
-https://preview.redd.it/185ld1blpw6c1.png?width=320&crop=smart&auto=webp&s=469541990159ee20329963764bfbb6283fcb4481)
+![](https://preview.redd.it/50kdwgglpw6c1.png?width=320&crop=smart&auto=webp&s=6d311ded3628e72b711011244db83f8c4fcc939f)
+![](https://preview.redd.it/185ld1blpw6c1.png?width=320&crop=smart&auto=webp&s=469541990159ee20329963764bfbb6283fcb4481)
 ![](https://preview.redd.it/6nebzkjkpw6c1.jpg?width=320&crop=smart&auto=webp&s=689b13885be659ba63d2ebd433ec31a8c0d3acc8)
 ![](https://preview.redd.it/h4huq92kpw6c1.png?width=640&crop=smart&auto=webp&s=5a50bdafe81594386b539f5a81aba97cf3a6776a)
 
