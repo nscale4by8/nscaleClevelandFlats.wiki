@@ -4,7 +4,7 @@
 
 ## Presentation to NMRA Mid Central Region Division 3 on Sunday Jan. 18, 2026 at 14:00
 
-I will present methods for building a web site that showcases your layout. I'll talk about free and commercial option with an emphasis on free. I'll also emphasize simple and easy techniques.
+I will present methods for building a web site that showcases your layout. I'll talk about free and commercial option with an emphasis on free. I'll also emphasize simple and easy techniques. [Materials are available at howtomakealayoutwebsite.github.io](https://howtomakealayoutwebsite.github.io//HowToMakeALayoutWebsite/) 
 
 ## Panorama of 48" x 126" layout as of 2025-02-20
 
