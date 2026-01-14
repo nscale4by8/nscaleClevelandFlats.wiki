@@ -2,9 +2,13 @@
 
 ## [Welcome to The N-Scale Cleveland Flats!](https://nscale4by8.github.io/nscaleClevelandFlats/)
 
-![](https://nscale4by8.github.io/nscaleClevelandFlats/trackPlan/overview0.png)
+## Presentation to NMRA Mid Central Region Division 3 on Sunday Jan. 18, 2026 at 14:00
 
-Panorama of 48" x 126" layout as of 2025-02-20
+I will present methods for building a web site that showcases your layout. I'll talk about free and commercial option with an emphasis on free. I'll also emphasize simple and easy techniques.
+
+## Panorama of 48" x 126" layout as of 2025-02-20
+
+![](https://nscale4by8.github.io/nscaleClevelandFlats/trackPlan/overview0.png)
 
 ## Vignettes
 
