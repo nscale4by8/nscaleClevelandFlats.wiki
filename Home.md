@@ -2,6 +2,13 @@
 
 ## [Welcome to The N-Scale Cleveland Flats!](https://nscale4by8.github.io/nscaleClevelandFlats/)
 
+<img width="640" height="416" alt="a" src="https://github.com/user-attachments/assets/e8ad0250-ef9c-4aa6-a733-9d4dbefcb69c" />
+<img width="640" height="391" alt="b" src="https://github.com/user-attachments/assets/87ae2877-3562-499e-b362-bb83c13c8c5b" />
+<img width="640" height="480" alt="c" src="https://github.com/user-attachments/assets/4f102c81-7dc0-431c-a1cb-a08905193967" />
+<img width="640" height="515" alt="d" src="https://github.com/user-attachments/assets/aca4cd85-63fe-4084-9f1f-020708cfb698" />
+<img width="640" height="361" alt="e" src="https://github.com/user-attachments/assets/1d0d155a-7809-46b8-a43c-5f4ac22b1e01" />
+<img width="640" height="405" alt="f" src="https://github.com/user-attachments/assets/8e6e2b83-07f5-49cb-b279-9d2099e221a7" />
+
 ## Presentation to NMRA Mid Central Region Division 3 on Sunday Jan. 18, 2026 at 14:00
 
 I will present methods for building a web site that showcases your layout. I'll talk about free and commercial option with an emphasis on free. I'll also emphasize simple and easy techniques. [Materials are available at howtomakealayoutwebsite.github.io](https://howtomakealayoutwebsite.github.io//HowToMakeALayoutWebsite/) 
