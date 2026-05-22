@@ -4,6 +4,7 @@
 
 <img width="640" height="416" alt="a" src="https://github.com/user-attachments/assets/e8ad0250-ef9c-4aa6-a733-9d4dbefcb69c" />
 <img width="640" height="391" alt="b" src="https://github.com/user-attachments/assets/87ae2877-3562-499e-b362-bb83c13c8c5b" />
+New tenement apartments.
 <img width="640" height="480" alt="c" src="https://github.com/user-attachments/assets/4f102c81-7dc0-431c-a1cb-a08905193967" />
 <img width="640" height="515" alt="d" src="https://github.com/user-attachments/assets/aca4cd85-63fe-4084-9f1f-020708cfb698" />
 <img width="640" height="361" alt="e" src="https://github.com/user-attachments/assets/1d0d155a-7809-46b8-a43c-5f4ac22b1e01" />
