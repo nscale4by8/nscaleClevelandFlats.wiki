@@ -20,9 +20,7 @@ The rocky side is the front. The module is setup to be an annex to my regular la
 All structures, bridges, abutments, railings, fences, etc. are original 3D models printed on a Bambu A1 with PLA 0.4mm nozzle and 0.2mm layer heights. Apart from the Kato track and raw materials, there are no commercial kits or components.
 
 <img width="1280" height="960" alt="ac" src="https://github.com/user-attachments/assets/d0b8f1c0-4e66-4384-aea5-8d1c252d0043" />
-<img width="1440" height="1080" alt="af" src="https://github.com/user-attachments/assets/aa777ebd-c8c1-42ac-a8a4-6995abf42a66" />
 <img width="898" height="1080" alt="ag" src="https://github.com/user-attachments/assets/e8c03aa6-ebb5-420f-9efc-c4ab5c388313" />
-<img width="1531" height="1080" alt="ah" src="https://github.com/user-attachments/assets/0cef7f17-5b47-43c9-bf5d-7bc05633b48f" />
 <img width="810" height="1080" alt="ai" src="https://github.com/user-attachments/assets/fa4704b3-c7af-49da-9d66-1ae652485534" />
 
 There's lots more to do: Painting, scenery, and at least two more major structures. I hope to display the module in show in Nov. as part of teh local N-Track club.
