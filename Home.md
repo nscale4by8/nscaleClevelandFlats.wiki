@@ -2,6 +2,19 @@
 
 ## [Welcome to The N-Scale Cleveland Flats!](https://nscale4by8.github.io/nscaleClevelandFlats/)
 
+## Status Update On N-Track Module Annex to The Main Layout
+<img width="3024" height="4032" alt="0qd1xtzbwzjh1" src="https://github.com/user-attachments/assets/184a19b2-92ae-4327-a1b5-d6055e888869" />
+<img width="960" height="677" alt="zztixwzbwzjh1" src="https://github.com/user-attachments/assets/5893a318-9941-4c64-b0dc-ec054f86efd8" />
+<img width="3024" height="3636" alt="o0q0fvzbwzjh1" src="https://github.com/user-attachments/assets/f71bd145-4851-475c-8b72-6df12aa439af" />
+<img width="960" height="720" alt="h78o8tzbwzjh1" src="https://github.com/user-attachments/assets/e1d8238e-805f-459a-afcd-b0503a0e6859" />
+<img width="960" height="720" alt="4sbltrzbwzjh1" src="https://github.com/user-attachments/assets/86308a69-3300-4f2e-97ee-f503c73f8069" />
+<img width="1280" height="1707" alt="oavynqzbwzjh1" src="https://github.com/user-attachments/assets/ac106568-be70-45ce-9140-967f08183a0c" />
+<img width="960" height="720" alt="u7no6pzbwzjh1" src="https://github.com/user-attachments/assets/31bcb5ab-b833-4c72-8e34-1a5f25deed31" />
+<img width="320" height="240" alt="2nzaapzbwzjh1" src="https://github.com/user-attachments/assets/8b897442-8e67-4d53-bbaf-16778fb9b3bb" />
+<img width="640" height="636" alt="94721ozbwzjh1" src="https://github.com/user-attachments/assets/c700dda5-0c34-4ed2-9e51-a353ca9c3ed1" />
+<img width="824" height="767" alt="q1tw74ll10kh1" src="https://github.com/user-attachments/assets/847112e0-206e-466d-b837-d787869d51ec" />
+
+
 <img width="640" height="416" alt="a" src="https://github.com/user-attachments/assets/e8ad0250-ef9c-4aa6-a733-9d4dbefcb69c" />
 <img width="640" height="391" alt="b" src="https://github.com/user-attachments/assets/87ae2877-3562-499e-b362-bb83c13c8c5b" />
 
