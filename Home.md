@@ -4,6 +4,9 @@
 
 ## New Status Update On N-Track Module Annex to The Main Layout
 
+<img width="959" height="1280" alt="ca" src="https://github.com/user-attachments/assets/1212a81c-60b2-4360-a8df-a3412bffc6e9" />
+<img width="960" height="1280" alt="cb" src="https://github.com/user-attachments/assets/0ee5cedc-3898-443f-8c44-5b69bb25976f" />
+
 These are progress pictures for my 48"x30" N-Track Module with track plan based on David K Smith's Jersey City Industrial Railroad:
 <img width="1087" height="1080" alt="aa" src="https://github.com/user-attachments/assets/88e89824-c923-4d2c-9f34-cb347b26edac" />
 
